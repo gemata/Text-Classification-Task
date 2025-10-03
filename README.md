@@ -107,6 +107,12 @@ jupyter notebook notebooks/eda.ipynb
 python src/train.py
 ```
 
+### Evaluate Models
+
+```bash
+python src/evaluate.py
+```
+
 ### Make Predictions
 
 **Command Line**:
